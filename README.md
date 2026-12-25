@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="promptless: let AI write your prompts" width="720" />
+  <img src="assets/banner.png" alt="promptless: let AI write your prompts" width="100%" />
 </p>
 
 # promptless
