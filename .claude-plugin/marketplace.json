@@ -1,0 +1,20 @@
+{
+  "name": "promptless",
+  "owner": {
+    "name": "Arda",
+    "url": "https://github.com/vinnor"
+  },
+  "metadata": {
+    "description": "Turns a rough idea into a short prompt that tells your main AI session how good the result has to be.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "promptless",
+      "source": "./",
+      "description": "Turns a rough idea into a short prompt that tells your main AI session how good the result has to be.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

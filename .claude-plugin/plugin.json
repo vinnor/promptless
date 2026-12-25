@@ -1,0 +1,21 @@
+{
+  "name": "promptless",
+  "version": "0.1.0",
+  "description": "Turns a rough idea into a short prompt that tells your main AI session how good the result has to be.",
+  "author": {
+    "name": "Arda",
+    "url": "https://github.com/vinnor"
+  },
+  "homepage": "https://github.com/vinnor/promptless",
+  "repository": "https://github.com/vinnor/promptless",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "antigravity",
+    "codex",
+    "agent-skills",
+    "prompt-engineering",
+    "prompt-writing",
+    "ai-agents"
+  ]
+}
